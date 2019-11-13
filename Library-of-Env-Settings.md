@@ -27,3 +27,4 @@ This will function as a library of Env settings.  If you are going to add someth
 | Q | `Q_CLUSTER_SUCCESSFUL_SAVE_LIMIT` | int | The number of successful tasks that can be saved (`0` for unlimited, `-1` for none) |
 | Q | `Q_CLUSTER_RUN_SYNC` | bool | Whether or not any tasks should be run synchronously or asynchronously |
 | Q | `Q_CLUSTER_CATCH_UP` | bool | Whether or not the cluster should try to catch up when the cluster was down for a while and is started back up | 
+| Elasticsearch | `ELASTICSEARCH_HOST` | string | The hostname of Elasticsearch |
