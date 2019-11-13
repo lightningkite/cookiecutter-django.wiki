@@ -21,3 +21,9 @@ This will function as a library of Env settings.  If you are going to add someth
 | AWS | `DJANGO_AWS_ACCESS_KEY_ID` | string | The AWS access key id to use for Django Storages and other AWS uses |
 | AWS | `DJANGO_AWS_SECRET_ACCESS_KEY` | string | The AWS secret access key to use for Django Storages and other AWS uses |
 | S3 | `DJANGO_AWS_STORAGE_BUCKET_NAME` | string | The S3 bucket for Django Storages |
+| Q | `Q_CLUSTER_WORKERS` | int | The number of workers available per each Q Cluster |
+| Q | `Q_CLUSTER_WORKER_RECYCLE_TASK_COUNT` | int | The number of tasks that a worker can do before the worker is recycled |
+| Q | `Q_CLUSTER_SECONDS_BEFORE_RETRY` | int | The number of seconds the cluster will wait for a task to finish before retrying the task |
+| Q | `Q_CLUSTER_SUCCESSFUL_SAVE_LIMIT` | int | The number of successful tasks that can be saved (`0` for unlimited, `-1` for none) |
+| Q | `Q_CLUSTER_RUN_SYNC` | bool | Whether or not any tasks should be run synchronously or asynchronously |
+| Q | `Q_CLUSTER_CATCH_UP` | bool | Whether or not the cluster should try to catch up when the cluster was down for a while and is started back up | 
